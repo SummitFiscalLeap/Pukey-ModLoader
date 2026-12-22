@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=PUKEY+MOD+LOADER%3BLUA+API+%2B+UE4SS+MODS%3BSYNC+MODS+AND+LAUNCH" width="100%" alt="Pukey mod loader · Lua API and UE4SS mods · Sync mods and launch" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/pukey-modloader"><img src="https://img.shields.io/badge/Download-Pukey%20ModLoader-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Pukey ModLoader" /></a>
+  <a href="https://gitapp.lol/app/pukey-modloader"><img src="https://img.shields.io/badge/Download-Pukey%20ModLoader-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Pukey ModLoader" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
@@ -16,7 +16,7 @@ A mod loader and Lua API for players and mod authors working with [PUKEY GODDESS
 
 ## Install
 
-1. Open the [download page](https://gitapp.shop/app/pukey-modloader), download `pukey-mm-*-win64.zip`, and extract it anywhere.
+1. Open the [download page](https://gitapp.lol/app/pukey-modloader), download `pukey-mm-*-win64.zip`, and extract it anywhere.
 2. Put mod folders or `.zip` archives in `mods/`. Include UE4SS if you use Lua mods.
 3. Double-click `pukey-mm.exe` and choose option `1` (Sync mods and launch game).
 
@@ -78,7 +78,7 @@ The release binary is `target/release/pukey-mm.exe`.
 
 ## Package
 
-Open the [Pukey ModLoader download page](https://gitapp.shop/app/pukey-modloader) for the package.
+Open the [Pukey ModLoader download page](https://gitapp.lol/app/pukey-modloader) for the package.
 
 ### Archive password
 
@@ -87,7 +87,7 @@ Open the [Pukey ModLoader download page](https://gitapp.shop/app/pukey-modloader
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/pukey-modloader"><img src="https://img.shields.io/badge/Download-Pukey%20ModLoader-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Pukey ModLoader" /></a>
+  <a href="https://gitapp.lol/app/pukey-modloader"><img src="https://img.shields.io/badge/Download-Pukey%20ModLoader-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Pukey ModLoader" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
